@@ -1,0 +1,33 @@
+{
+  "data": [
+    {
+      "_id": "EXEMPLO_POSICAO_001",
+      "agency_id": "EXEMPLO_OPERADOR",
+      "vehicle_id": "EXEMPLO_VEICULO",
+      "trip_id": "EXEMPLO_VIAGEM",
+      "route_id": "EXEMPLO_ROTA",
+      "route_short_name": "EXEMPLO_LINHA",
+      "pattern_id": "EXEMPLO_PERCURSO",
+      "shape_id": "EXEMPLO_SHAPE",
+      "direction_id": "0",
+      "stop_id": "EXEMPLO_PARAGEM",
+      "ride_id": "EXEMPLO_CIRCULACAO",
+      "latitude": 38.72,
+      "longitude": -9.14,
+      "speed": 12,
+      "bearing": 180,
+      "current_status": "IN_TRANSIT_TO",
+      "created_at": 1796634000000,
+      "received_at": 1796634001000,
+      "calendar_date": "2026-12-07",
+      "operational_date": 20261207,
+      "bearing_method": "measured",
+      "geohash": null,
+      "license_plate": null
+    }
+  ],
+  "error": null,
+  "status_code": 200,
+  "generated_at": 1796634001000,
+  "timestamp": 1796634001000
+}
